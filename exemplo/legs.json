@@ -1,0 +1,25 @@
+{
+  "legs": [
+    {
+      "mode": "train",
+      "km": 620
+    },
+    {
+      "mode": "bus",
+      "km": 180
+    },
+    {
+      "mode": "car",
+      "km": 240,
+      "passengers": 3
+    },
+    {
+      "mode": "ferry",
+      "km": 90
+    },
+    {
+      "mode": "bike",
+      "km": 35
+    }
+  ]
+}
